@@ -1,11 +1,5 @@
 # Data dictionary and provenance
 
-## What these files contain
-
-`bci_article_scores.csv` contains 60 candidate records from The Synapses' BCI project, joined one-to-one by the unique article IDs in the selected final snapshot. An earlier planning document warns that IDs were reused across collection batches; that is why this case study uses one pinned final snapshot and never merges different batches by ID.
-
-`review_decisions.csv` supplies a transparent starting set of inclusion decisions. `optional_archived_scibert_scores.csv` contains the original 60-row transformer summary, unchanged. `provenance.json` records the source commit, file hashes, authors, dates, and scoring versions.
-
 **Original team:** Coco Zhao, Ally O'Shea, Carter Grohe; DS 4002, UVA. The original README describes collection on September 14-24, 2026. The final CSV's `retrieved_at` values span September 23-25, 2026. These are different source records of timing; the case study preserves that discrepancy. Recorded nonmissing publication dates span January 30, 2024 to August 28, 2026. They are scraped metadata, not independently verified dates.
 
 ## Original team files included unchanged
