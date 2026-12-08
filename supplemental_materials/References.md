@@ -7,7 +7,6 @@
 **[2] C. J. Hutto.** "About the Scoring," *VADER-Sentiment-Analysis*, official project README. https://github.com/cjhutto/vaderSentiment#about-the-scoring. Accessed December 7, 2026.
 
 
-## Methods and background
 
 **[3] C. J. Hutto and E. Gilbert.** "VADER: A Parsimonious Rule-Based Model for Sentiment Analysis of Social Media Text." *Proceedings of the International AAAI Conference on Web and Social Media*, 8(1), pp. 216-225, 2014. https://doi.org/10.1609/icwsm.v8i1.14550.
 
