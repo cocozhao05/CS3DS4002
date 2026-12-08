@@ -27,7 +27,7 @@ Six records were excluded during the initial review: one duplicate, one CAPTCHA 
 
 VADER sentiment scores were **recalculated for this case study** using VADER 3.3.2 and NLTK 3.9.2 with the original repository's frozen text data. The original sentiment scores and sentence counts are also provided for comparison. Because of differences in sentence tokenization, the recalculated values may differ from those reported in the original presentation. Some text extracts may still include references or unrelated webpage content. Examine examples from the dataset and consider these limitations when interpreting your results.
 
-Read [data/README.md](data/README.md) before analyzing the data. All raw text URLs are pinned to commit `db60808120da95d5ceb7bd0241ada4fe5f49bbf6`; hashes detect changed files. The original saved extracts are included in `data/articles/` exactly as supplied in the team repository ZIP, including failed or partial extracts. Their original publisher rights and attribution remain unchanged.
+All raw text URLs are pinned to commit `db60808120da95d5ceb7bd0241ada4fe5f49bbf6`; hashes detect changed files. The original saved extracts are included in `data/articles/` exactly as supplied in the team repository ZIP, including failed or partial extracts. Their original publisher rights and attribution remain unchanged.
 
 ## Quick start
 
