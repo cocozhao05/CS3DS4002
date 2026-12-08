@@ -109,5 +109,3 @@ Follow the rubric. Report the primary comparison, describe what changes when the
  [reference list](supplemental_materials/References.md) 
 ## Credit 
 This is an individual case-study adaptation of the team's DS 4002 project, *Assessing the Difference in Sentiment Between Research and News Articles on the Subject of Brain-Computer Interfaces*. The original materials are at https://github.com/allyoshea/DS4002_Project. Thanks to Dr. Loreto Alonzi and Naman Patel for guidance on the original project.
-
-See [RIGHTS_AND_ATTRIBUTION.md](RIGHTS_AND_ATTRIBUTION.md). Article copyright remains with the original rights holders. The original project's MIT license does not transfer ownership of publisher articles. The NIH reading excludes its third-party photograph and logos. VADER documentation retains its own license.
