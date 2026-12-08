@@ -14,9 +14,6 @@
 | `sentiment_results.csv` | Original article-level SciBERT sentence-class proportions |
 | `sentence_sentiment_results.csv` | Original sentence text, class predictions, and scores for 15,662 segments |
 
-These files come directly from the supplied repository ZIP. They have not been cleaned, relabeled, or regenerated. `optional_archived_scibert_scores.csv` is a byte-identical convenience copy of `sentiment_results.csv` retained for compatibility with the first CS3 package.
-
-The added `bci_article_scores.csv`, `review_decisions.csv`, and `provenance.json` support the teaching exercise. Read the [original data README](../supplemental_materials/original_project_documentation/data/README.md) for the team's original descriptions and the [manifest](../supplemental_materials/Original_Repository_Manifest.json) for file-level provenance.
 
 ## Dictionary for bci_article_scores.csv
 
