@@ -16,7 +16,7 @@
 
 | File or folder | Contents |
 |---|---|
-| `articles/` | All 60 original saved text extracts, including the documented problematic records |
+| `data/articles` | All 60 original saved text extracts, including the documented problematic records |
 | `articles.csv` | Original article IDs, publisher/source, date, title, author, URL, description, text path, and retrieval timestamp |
 | `urls.txt` | Original source URL list |
 | `article_length_results.csv` | Original length results and archived article-type labels |
@@ -53,34 +53,4 @@ The added `bci_article_scores.csv`, `review_decisions.csv`, and `provenance.json
 
 `mean_neg + mean_neu + mean_pos` is approximately 1. None of those components is interchangeable with the compound score. Values are model outputs, not human sentiment labels.
 
-## Documented review decisions
 
-The final saved extracts were inspected. Apply content-based exclusion rules before inspecting the direction of the group difference. A short article is not automatically invalid.
-
-| ID | Initial group | Decision and evidence |
-|---|---|---|
-| 5 | Scientific | Exclude: an abstract, subscription information, and references, without the full article body |
-| 6 | Scientific | Exclude: human-verification page; title says Radware Bot Manager Captcha |
-| 16 | Scientific | Exclude: same URL and byte-identical extract as ID 15; keep the first record |
-| 37 | News/Media | Exclude: saved content is access/subscription information, not the news article |
-| 45 | News/Media | Exclude: access information, a supplement note, and a correction; the article body is absent |
-| 46 | News/Media | Exclude: the extract explicitly ends at a STAT+ subscription boundary |
-
-The primary sample is 27 Scientific and 27 News/Media articles. ID 59 is short but contains a coherent funding news story; it is retained. IDs 37 and 45 are labeled Scientific in the archived length table, while the original analysis scripts group them as News/Media. Their publisher is Nature, illustrating why a publisher name alone is not a reliable genre label. Their exclusions make this conflict irrelevant to the primary group comparison.
-
-## What remains uncertain
-
-The retained extracts have not been certified as clean full texts. References, menus, quoted speech, and other webpage material can affect scores. Articles were selected by the original team, not sampled randomly; topic, source, date, article length, and repeated coverage may all be confounded with genre. Equal article weighting prevents long articles from directly dominating the group mean, but it does not resolve these biases. A small sentence audit cannot validate every article.
-
-The scripts keep the precomputed case-study scores fixed. If you make new text-cleaning decisions, recompute scores and record your preprocessing separately. Do not remove valid low- or high-scoring articles to obtain a preferred result.
-
-## Optional archived SciBERT dictionary
-
-| Variable | Meaning |
-|---|---|
-| `article_id` | Same snapshot ID |
-| `sentences` | Sentence count from the original transformer's separate segmentation/filtering procedure |
-| `positive_pct`, `negative_pct`, `neutral_pct` | Fractions on a 0-1 scale, despite the `_pct` suffix; fraction of analyzed segments assigned each class |
-| `overall_sentiment` | Most frequent sentence class within the article |
-
-The original code used `puzzz21/sci-sentiment-classify`, a sentiment-fine-tuned SciBERT model; it did not use bare SciBERT as an off-the-shelf sentiment classifier. Original segmentation removed spans shorter than 20 characters and truncated model inputs to 512 tokens. This differs from the VADER workflow and complicates direct model comparisons.
