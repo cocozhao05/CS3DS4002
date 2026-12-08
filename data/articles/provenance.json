@@ -1,0 +1,40 @@
+{
+  "case_study_created": "2026-12-07",
+  "case_study_author": "Coco Zhao",
+  "original_team": [
+    "Coco Zhao",
+    "Ally O’Shea",
+    "Carter Grohe"
+  ],
+  "original_repository": "https://github.com/allyoshea/DS4002_Project",
+  "source_commit": "db60808120da95d5ceb7bd0241ada4fe5f49bbf6",
+  "source_snapshot_url": "https://github.com/allyoshea/DS4002_Project/tree/db60808120da95d5ceb7bd0241ada4fe5f49bbf6",
+  "collection_window_reported_in_original_readme": "September 14-24, 2026",
+  "retrieved_at_range_in_metadata": [
+    "2026-09-23T10:43:32",
+    "2026-09-25T09:06:34"
+  ],
+  "case_study_scores": "Recomputed from the pinned raw extracts, including known bad extracts before exclusions.",
+  "versions": {
+    "vaderSentiment": "3.3.2",
+    "nltk": "3.9.2",
+    "tokenizer": "English punkt_tab"
+  },
+  "scoring_rule": "Mean of sentence-level VADER scores; each article has equal weight in the group comparison.",
+  "group_rule": "Original analysis scripts use IDs 1-30 Scientific and 31-60 News/Media; preserve this rule. Archived metadata instead labels 37 and 45 Scientific; both are excluded for unusable extracts.",
+  "source_files_sha256": {
+    "data/articles.csv": "711a0710e751143c04ae53c794fa3451b3980334f14a7a95e9b09190c375c7a4",
+    "data/article_length_results.csv": "fd3ab84fdfdd6545636709632b42fb1305d526d3ad963fae93f9d8f1717fc875",
+    "data/vader_sentiment_data.csv": "ba87f850bd5890e02e0cad3f277ad7fe4904f6193d12797a6ec847de6c75f592",
+    "data/sentiment_results.csv": "98a9513e64bf5c4d92e482ea9b5480e44e62f88c48b1e0e7dc35716b3115a365",
+    "scripts/04_sentiment_vader.py": "b56a428d5041a2112c9ba04d5a4706aa80b19d003443694f157bd624e22a1756"
+  },
+  "uploaded_archive": {
+    "filename": "DS4002_Project-main (3).zip",
+    "sha256": "7d0066d32b48f8708b53456b76f726ee1644d9fee26d57b22e481f43db3f3a00",
+    "matches_source_commit": true,
+    "original_files_retained_unchanged": 94,
+    "manifest": "supplemental_materials/Original_Repository_Manifest.json"
+  },
+  "local_article_directory": "data/articles"
+}
