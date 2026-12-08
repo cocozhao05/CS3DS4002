@@ -8,10 +8,6 @@
 
 **Original team:** Coco Zhao, Ally O'Shea, Carter Grohe; DS 4002, UVA. The original README describes collection on September 14-24, 2026. The final CSV's `retrieved_at` values span September 23-25, 2026. These are different source records of timing; the case study preserves that discrepancy. Recorded nonmissing publication dates span January 30, 2024 to August 28, 2026. They are scraped metadata, not independently verified dates.
 
-**Source repository:** https://github.com/allyoshea/DS4002_Project  
-**Frozen commit:** `db60808120da95d5ceb7bd0241ada4fe5f49bbf6`  
-**Case-study preparation:** December 7, 2026.
-
 ## Original team files included unchanged
 
 | File or folder | Contents |
