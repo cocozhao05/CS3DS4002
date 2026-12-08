@@ -1,26 +1,19 @@
 # Who Sounds More Optimistic?
 ## A case study of brain-computer interfaces in news and science
 
-**Case-study author:** Coco Zhao, University of Virginia, DS 4002  
-**Original project:** The Synapses - Coco Zhao, Ally O'Shea, and Carter Grohe  
-**Audience:** Second-year UVA students with introductory Python and statistics  
-**Case-study repository:** https://github.com/cocozhao05/CS3DS4002
 
-Imagine you are a data reporter for a UVA student science publication. Your editor wants to know whether news coverage of brain-computer interfaces (BCIs) sounds more optimistic than scientific writing about the same technology. Use article-level sentiment scores, inspect the underlying text, and decide what the evidence can support.
+Imagine you are writing for a UVA student science publication. Your editor wants to find out whether news articles about brain-computer interfaces (BCIs) tend to sound more optimistic than scientific articles on the same topic. Compare article-level sentiment scores, examine examples from the original articles, and determine what conclusions can reasonably be drawn from the data.
+Start with [Hook.pdf](Hook.pdf), then read [Rubric.pdf](Rubric.pdf). The assignment asks for an evidence-based editorial briefing, not a predetermined finding. You do not need to train a neural network or scrape publishers' websites!
 
-Start with [Hook.pdf](Hook.pdf), then read [Rubric.pdf](Rubric.pdf). The assignment asks for an evidence-based editorial briefing, not a predetermined finding. You do not need to train a neural network or scrape publishers' websites.
-
-## What is included?
+## What is included
 
 | Location | Purpose |
 |---|---|
-| `Hook.pdf` | One-page scenario and mission |
-| `Rubric.pdf` | Two-page purpose, task, deliverables, and success criteria |
+| `Hook.pdf` | One-page hook |
+| `Rubric.pdf` | Two-page goal |
 | `data/` | Original 60 article text files, metadata, VADER and SciBERT results, plus the case-study analysis table and review decisions |
-| `scripts/` | The team's six original scripts, plus four case-study helper scripts |
-| `supplemental_materials/` | Two printable readings, the team's original figures and documentation, method notes, references, and editable documents |
-| `requirements.txt` | Python dependencies for the student workflow |
-| `outputs/` | Destination for your generated tables, figures, and local sentence audit |
+| `scripts/` | Our original scripts and helper script|
+| `supplemental_materials/` | Two printable readings, the team's original figures and documentation|
 
 ## Materials reused from the original project
 
