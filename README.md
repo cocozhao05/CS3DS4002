@@ -17,26 +17,15 @@ Start with [Hook.pdf](Hook.pdf), then read [Rubric.pdf](Rubric.pdf). The assignm
 
 ## Materials reused from the original project
 
-All **94 files** from the supplied original repository are retained byte-for-byte. A [source manifest](supplemental_materials/Original_Repository_Manifest.json) records every original path, destination, and file hash.
-
-| Original project material | Location in this case study |
-|---|---|
-| 60 collected article extracts | `data/articles/001.txt` through `060.txt` |
-| Article metadata, URLs, length table, and saved VADER/SciBERT results | Original filenames directly in `data/` |
-| Six collection, sentiment-analysis, and EDA scripts | Original filenames directly in `scripts/` |
-| 15 original figures and the EDA table | `supplemental_materials/original_project_results/` |
-| Original README, data dictionary, script notes, and environment list | `supplemental_materials/original_project_documentation/` |
-| Original project license | `LICENSE` |
-
-The hook, student rubric, readings, review decisions, and four helper scripts adapt those materials for CS3. The added analysis table contains recomputed VADER scores; the team's saved VADER and SciBERT results remain available in their original files. Start with the teaching workflow below. For the original scripts and optional reproduction, see the [original-project guide](supplemental_materials/Original_Project_Guide.md).
+Our saved VADER and SciBERT results remain available in their original files.
 
 ## Dataset and scope
 
-The original team collected 60 candidate BCI articles. Its analysis scripts grouped IDs 1-30 as Scientific and IDs 31-60 as News/Media. This case study preserves that grouping and keeps the inconsistent archived metadata labels in a separate column. The attached presentation described a 30/30 sample; the archived length table instead labels two Nature news items as Scientific. Both have unusable extracts and are excluded from the primary teaching sample.
+The original team collected 60 BCI article candidates. In the original analysis scripts, articles with IDs 1–30 were classified as Scientific, while IDs 31–60 were classified as News/Media. This case study follows the original grouping and records any conflicting metadata labels in a separate column. Although the original presentation reported 30 articles in each group, the archived article length table classified two Nature news articles as Scientific. Both articles contained unusable text extracts and were excluded from the primary analysis.
 
-The supplied review decisions remove six records: one duplicate, one CAPTCHA response, two access-only pages, and two partial articles. This leaves **54 articles, 27 in each group**. Equal group sizes are incidental; do not discard valid observations just to balance the groups. These exclusions address observed problems but do not guarantee that all remaining extracts are clean or that the sample is representative.
+Six records were excluded during the initial review: one duplicate, one CAPTCHA response, two access-only pages, and two incomplete articles. This leaves **54 articles, with 27 in each group**. The equal group sizes are coincidental, so there is no need to remove valid articles simply to maintain balanced groups. While these exclusions address identified data quality issues, some problems may remain, and the sample may not be representative of BCI literature and news coverage more broadly.
 
-VADER scores were **recomputed for this case study** with VADER 3.3.2 and NLTK 3.9.2 from the original repository's frozen text snapshot. The original scores and sentence counts are retained as comparison columns. Tokenizer differences mean the new values need not match the original presentation. The underlying text may contain references or webpage material. Inspect examples and qualify your conclusion.
+VADER sentiment scores were **recalculated for this case study** using VADER 3.3.2 and NLTK 3.9.2 with the original repository's frozen text data. The original sentiment scores and sentence counts are also provided for comparison. Because of differences in sentence tokenization, the recalculated values may differ from those reported in the original presentation. Some text extracts may still include references or unrelated webpage content. Examine examples from the dataset and consider these limitations when interpreting your results.
 
 Read [data/README.md](data/README.md) before analyzing the data. All raw text URLs are pinned to commit `db60808120da95d5ceb7bd0241ada4fe5f49bbf6`; hashes detect changed files. The original saved extracts are included in `data/articles/` exactly as supplied in the team repository ZIP, including failed or partial extracts. Their original publisher rights and attribution remain unchanged.
 
@@ -71,7 +60,7 @@ python -m nltk.downloader punkt_tab
 
 If your computer uses `python3` instead of `python`, substitute that command consistently. A notebook is optional; the supplied scripts run in the terminal.
 
-### 1. Inspect and prepare the data
+### 1. Inspect 
 
 Read `data/review_decisions.csv` and the linked evidence in `data/README.md`. Document any justified changes to the inclusion decisions. Then run:
 
@@ -81,8 +70,7 @@ python scripts/01_prepare_data.py
 
 This validates IDs, score ranges, and decisions, checks that no duplicate URLs remain, and saves the retained data, exclusions, and sample counts. It does not silently fill missing metadata or assign zero sentiment to empty text.
 
-### 2. Compare the groups
-
+### 2. Compare
 ```bash
 python scripts/02_compare_groups.py
 ```
@@ -91,7 +79,7 @@ Read `outputs/group_summary.csv` and `outputs/welch_comparison.csv`. The differe
 
 The two figures show (1) article sentiment distributions and (2) article length versus sentiment. Write your own captions and interpretation. Do not call standard deviation a confidence interval, or treat each sentence as an independent article.
 
-### 3. Audit the model on 12 sentences
+### 3. Audit the model
 
 ```bash
 python scripts/03_sentence_audit.py prepare
@@ -113,13 +101,8 @@ After the packages and tokenizer are installed, the audit runs locally using the
 
 Follow the rubric. Report the primary comparison, describe what changes when the six excluded records are restored, and explain why that sensitivity comparison contains known invalid records. A statistically significant score difference does not establish misinformation, clinical benefit, or public opinion.
 
-## Optional extensions
 
-- Recompute all supplied scores with `python scripts/00_recompute_scores.py`. This reads the 60 bundled original extracts and saves a separate comparison file. Use `--article-dir /path/to/data/articles` to point to another verified local copy.
-- Explore `data/optional_archived_scibert_scores.csv` after reading `supplemental_materials/Methods_and_Original_Project.md`. Its `positive_pct` is a fraction of sentences given a positive class, not VADER's `mean_pos` or compound score. No SciBERT model download is required for the core task.
-- Review reference sections or repeated coverage of the same event and propose a more careful sampling or text-cleaning strategy.
-
-## Readings and references
+## Readings
 
 1. https://www.nih.gov/news-events/nih-research-matters/device-helps-people-paralysis-communicate
 2. https://github.com/cjhutto/vaderSentiment#about-the-scoring
@@ -128,8 +111,7 @@ Printable copies for the hard-copy submission are included as the [NIH explainer
 
 The full annotated [reference list](supplemental_materials/References.md) provides starting points, method documentation, and original-project attribution.
 
-## Credit and reuse
-
+## Credit 
 This is an individual case-study adaptation of the team's DS 4002 project, *Assessing the Difference in Sentiment Between Research and News Articles on the Subject of Brain-Computer Interfaces*. The original materials are at https://github.com/allyoshea/DS4002_Project. Thanks to Dr. Loreto Alonzi and Naman Patel for guidance on the original project.
 
 See [RIGHTS_AND_ATTRIBUTION.md](RIGHTS_AND_ATTRIBUTION.md). Article copyright remains with the original rights holders. The original project's MIT license does not transfer ownership of publisher articles. The NIH reading excludes its third-party photograph and logos. VADER documentation retains its own license.
