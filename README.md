@@ -106,10 +106,7 @@ Follow the rubric. Report the primary comparison, describe what changes when the
 1. https://www.nih.gov/news-events/nih-research-matters/device-helps-people-paralysis-communicate
 2. https://github.com/cjhutto/vaderSentiment#about-the-scoring
 
-Printable copies for the hard-copy submission are included as the [NIH explainer](supplemental_materials/Reading_1_NIH_BCI_Explainer.pdf) and [VADER scoring documentation](supplemental_materials/Reading_2_VADER_Scoring.pdf).
-
-The full annotated [reference list](supplemental_materials/References.md) provides starting points, method documentation, and original-project attribution.
-
+ [reference list](supplemental_materials/References.md) 
 ## Credit 
 This is an individual case-study adaptation of the team's DS 4002 project, *Assessing the Difference in Sentiment Between Research and News Articles on the Subject of Brain-Computer Interfaces*. The original materials are at https://github.com/allyoshea/DS4002_Project. Thanks to Dr. Loreto Alonzi and Naman Patel for guidance on the original project.
 
